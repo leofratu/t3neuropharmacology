@@ -5,6 +5,7 @@ node_modules
 *.log
 *.tsbuildinfo
 apps/*/dist
+infra/*/dist
 .astro
 packages/*/dist
 .env
@@ -26,5 +27,8 @@ squashfs-root/
 .gstack/
 dist-electron/
 .electron-runtime/
+.alchemy/
+.env*
+!.env.example
 .playwright-cli/
 output/playwright/

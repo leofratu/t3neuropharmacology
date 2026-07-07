@@ -43,10 +43,13 @@ import Migration0027 from "./Migrations/027_ProviderSessionRuntimeInstanceId.ts"
 import Migration0028 from "./Migrations/028_ProjectionThreadSessionInstanceId.ts";
 import Migration0029 from "./Migrations/029_ProjectionThreadDetailOrderingIndexes.ts";
 import Migration0030 from "./Migrations/030_ProjectionThreadShellArchiveIndexes.ts";
-import Migration0031 from "./Migrations/031_NeuropharmEvidenceLibrary.ts";
-import Migration0032 from "./Migrations/032_NeuropharmAnalysisRuns.ts";
-import Migration0033 from "./Migrations/033_NeuropharmReceptorDatabase.ts";
-import Migration0034 from "./Migrations/034_NeuropharmLocalDatabaseSnapshotsRepair.ts";
+import Migration0031 from "./Migrations/031_AuthAuthorizationScopes.ts";
+import Migration0032 from "./Migrations/032_AuthPairingProofKeyThumbprint.ts";
+import Migration0033 from "./Migrations/031_NeuropharmEvidenceLibrary.ts";
+import Migration0034 from "./Migrations/032_NeuropharmAnalysisRuns.ts";
+import Migration0035 from "./Migrations/033_NeuropharmReceptorDatabase.ts";
+import Migration0036 from "./Migrations/034_NeuropharmLocalDatabaseSnapshotsRepair.ts";
+import Migration0037 from "./Migrations/037_AuthSchemaRepair.ts";
 
 /**
  * Migration loader with all migrations defined inline.
@@ -89,10 +92,13 @@ export const migrationEntries = [
   [28, "ProjectionThreadSessionInstanceId", Migration0028],
   [29, "ProjectionThreadDetailOrderingIndexes", Migration0029],
   [30, "ProjectionThreadShellArchiveIndexes", Migration0030],
-  [31, "NeuropharmEvidenceLibrary", Migration0031],
-  [32, "NeuropharmAnalysisRuns", Migration0032],
-  [33, "NeuropharmReceptorDatabase", Migration0033],
-  [34, "NeuropharmLocalDatabaseSnapshotsRepair", Migration0034],
+  [31, "AuthAuthorizationScopes", Migration0031],
+  [32, "AuthPairingProofKeyThumbprint", Migration0032],
+  [33, "NeuropharmEvidenceLibrary", Migration0033],
+  [34, "NeuropharmAnalysisRuns", Migration0034],
+  [35, "NeuropharmReceptorDatabase", Migration0035],
+  [36, "NeuropharmLocalDatabaseSnapshotsRepair", Migration0036],
+  [37, "AuthSchemaRepair", Migration0037],
 ] as const;
 
 export const makeMigrationLoader = (throughId?: number) =>
